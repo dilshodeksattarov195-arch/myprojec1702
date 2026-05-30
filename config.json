@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "invoiceeync",
+        "uuid": 10591546,
+        "checksum": "xdlaig"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
